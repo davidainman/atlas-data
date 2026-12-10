@@ -1,6 +1,6 @@
 # The Areal Typology of Languages of the Americas (ATLAs) database
 
-This database is registered with [Zenodo](https://zenodo.org/records/14504420) and part of a published paper (to be linked to). Please cite this data by referring to that paper (citation to follow).
+This database is registered with [Zenodo](https://zenodo.org/records/14504420) and part of a [published paper](https://www.nature.com/articles/s41597-025-05169-4). Please cite this data by referring to that paper and the appropriate version released on Zenodo.
 
 All modules of the database are provided in the CLDF format. The `cldf-atlas` module contains the main ATLAs database, which encodes typological variables for languages as a whole across many domains. This is the data that is exposed through the [atlasclld CLLD](https://github.com/davidainman/atlasclld) web interface. Individual feature set descriptions for the main database are included in the `featuresets` folder, which further document the database.
 
