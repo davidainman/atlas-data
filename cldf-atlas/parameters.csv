@@ -262,5 +262,5 @@ WO-01e,WO,First clausal element,What is the first element in a transitive clause
 WO-01f,WO,S-first order,"If the first element is S, what is the full word order?",NA | SVO | SOV,"""single-valued""",TRUE
 WO-01g,WO,V-first order,"If the first element is V, what is the full word order?",NA | VSO | VOS,"""single-valued""",TRUE
 WO-01h,WO,O-first order,"If the first element is O, what is the full word order?",NA | OVS | OSV,"""single-valued""",TRUE
-WO-02,WO,Attr order,What is the common and basic word order for Attributive and Noun?,Attr-N | N-Attr | no dominant order | NA,"""single-valued""",FALSE
+WO-02,WO,Attributive order,What is the common and basic word order for Attributive and Noun?,Attr-N | N-Attr | no dominant order | NA,"""single-valued""",FALSE
 WO-03,WO,Possession order,"What is the common and basic word order for Possessor (sometimes, ""genitive"") and Possessed (noun) for the open class of nouns?",PSSR-PSSD | PSSD-PSSR | no dominant order | NA,"""single-valued""",FALSE
